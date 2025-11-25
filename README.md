@@ -1,1 +1,1 @@
-### Paste the git repo in the ~/.config/tmuc folder
+### Paste the git repo in the ~/.config/tmux folder
